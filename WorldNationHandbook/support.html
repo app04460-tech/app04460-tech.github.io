@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>サポート | カントリーネーム</title>
+<style>
+  :root { --bg:#f7f9fb; --card:#ffffff; --text:#1a202c; --sub:#5a6572; --accent:#ff3b30; --line:#e3e8ee; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#15181c; --card:#1f242a; --text:#e8ecf0; --sub:#9aa4ae; --line:#333a42; }
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;
+         background:var(--bg); color:var(--text); line-height:1.9; }
+  .wrap { max-width:720px; margin:0 auto; padding:48px 20px 64px; }
+  nav { font-size:.85rem; margin-bottom:28px; }
+  nav a { color:var(--sub); text-decoration:none; }
+  nav a:hover { color:var(--accent); }
+  h1 { font-size:1.4rem; margin-bottom:6px; }
+  h1::after { content:""; display:block; width:56px; height:5px; border-radius:3px;
+              background:var(--accent); margin-top:10px; }
+  h2 { font-size:1.05rem; margin:28px 0 8px; }
+  p { margin-bottom:12px; font-size:.95rem; }
+  ul { margin:0 0 12px 1.4em; font-size:.95rem; }
+  li { margin-bottom:4px; }
+  .lead { color:var(--sub); font-size:.9rem; margin:14px 0 30px; }
+  .faq { background:var(--card); border:1px solid var(--line); border-radius:12px;
+         padding:16px 20px; margin-bottom:12px; }
+  .faq h3 { font-size:.95rem; margin-bottom:6px; }
+  .faq p { color:var(--sub); font-size:.9rem; margin:0; }
+  .faq ul, .faq ol { color:var(--sub); font-size:.9rem; margin:6px 0 0 1.4em; }
+  .note { color:var(--sub); font-size:.85rem; }
+  a { color:var(--accent); }
+  footer { margin-top:44px; color:var(--sub); font-size:.8rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="../index.html">← アプリ一覧</a></nav>
+  <h1>カントリーネーム サポート</h1>
+  <p class="lead">ISO 3166-1 に収録された249の国・地域を五十音とコードで引き、地図で位置と首都を確かめる国名辞典アプリ「カントリーネーム」のサポートページです。</p>
+
+  <h2>動作環境</h2>
+  <ul>
+    <li>iPhone・iPad(iOS 26.2 / iPadOS 26.2以降)</li>
+    <li>アカウント登録不要です。国・地域のデータはアプリに内蔵しています</li>
+  </ul>
+
+  <h2>主な機能</h2>
+  <ul>
+    <li>ISO 3166-1 の全249エントリ(国・地域)を、五十音の行タブで一覧</li>
+    <li>日本語名・英語名・国名コード(2文字・3文字)・数字コード・首都名からの検索</li>
+    <li>一覧から選ぶと、地球儀から選んだ国・地域へ地図がズーム</li>
+    <li>選んだ国・地域の首都を地図上に★で表示</li>
+    <li>各国・地域の Wikipedia の記事を Safari で表示</li>
+  </ul>
+
+  <h2>よくある質問</h2>
+
+  <div class="faq">
+    <h3>Q. 収録されている「国・地域」はどう決めていますか?</h3>
+    <p>A. 国際規格 ISO 3166-1 に登録されている249のエントリをすべて収録しています。独立国のほか、海外領土などの地域も含みます。本アプリは国・地域のコードの一覧であり、特定の国・地域の法的地位や国家承認の状況について、いかなる立場も示すものではありません。</p>
+  </div>
+
+  <div class="faq">
+    <h3>Q. 首都はどの資料に基づいていますか?</h3>
+    <p>A. Wikidata の首都の情報を基に、一部を外務省の各国基礎データの表記・扱いに合わせて修正しています。首都の扱いに注意が必要な場合(首都の地位に争いがある、実質的な首都機能が別の都市にある、など)は、地図の首都名に「(注)」を付け、アプリ内の About 画面「首都の注記」に説明を載せています。</p>
+  </div>
+
+  <div class="faq">
+    <h3>Q. 首都の★が表示されない国があります</h3>
+    <p>A. 次の場合は★を表示しません。</p>
+    <ul>
+      <li>首都が国・地域のピンのすぐ近くにある場合:★がピンに隠れるため、ピンの名前の下に「★ 首都名」と表示します</li>
+      <li>首都名が国名と同じ都市国家(モナコ・バチカンなど)の場合:ピンの名前だけを表示します</li>
+      <li>首都の無い地域(南極など)の場合</li>
+    </ul>
+  </div>
+
+  <div class="faq">
+    <h3>Q. 首都名で検索できますか?</h3>
+    <p>A. できます。例えば「ナイロビ」と入力するとケニアが表示されます。ひらがなで入力しても検索できます。一部の国では、首都以外の主要な都市(憲法上の首都や実質的な首都機能のある都市)の名前でも検索できます。</p>
+  </div>
+
+  <div class="faq">
+    <h3>Q. 国境線は正確ですか?</h3>
+    <p>A. 地図と国境線の表示は Apple のマップに依存しており、本アプリが独自に国境を描画することはありません。</p>
+  </div>
+
+  <div class="faq">
+    <h3>Q. オフラインで使えますか?</h3>
+    <p>A. 国・地域のデータ(名前・コード・首都)はアプリに内蔵されているため、一覧と検索は通信なしで使えます。地図の表示と、Wikipedia の記事の表示には通信が必要です。</p>
+  </div>
+
+  <h2>お問い合わせ</h2>
+  <p>不具合のご報告や、国名・首都名の表記の誤りなどのお気づきの点は、以下までお寄せください。</p>
+  <p><a href="mailto:app04460@gmail.com">app04460@gmail.com</a></p>
+  <p class="note">お問い合わせの際は、お使いの機種名・iOSのバージョン・データバージョン(アプリ内の About 画面で確認できます)をお知らせいただけると、調査がスムーズです。</p>
+  <p class="note">※個人開発のため、返信までお時間をいただく場合があります。あらかじめご了承ください。</p>
+
+  <footer><a href="privacy.html" style="color:var(--sub)">プライバシーポリシー</a></footer>
+</div>
+</body>
+</html>
