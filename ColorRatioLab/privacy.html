@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー | Color Ratio Lab</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f7f9fb; --card: #ffffff; --text: #1a202c; --sub: #5a6572;
+    --accent: #6339a6; --line: #e3e8ee;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15181c; --card: #1f242a; --text: #e8ecf0; --sub: #a8b1bb;
+      --accent: #c9aafa; --line: #333a42;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text); line-height: 1.9;
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+  nav { font-size: .85rem; margin-bottom: 28px; }
+  nav a, footer a { color: var(--sub); }
+  a { color: var(--accent); text-underline-offset: .2em; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  h1 { font-size: 1.4rem; line-height: 1.5; margin: 0 0 6px; }
+  h1::after {
+    content: ""; display: block; width: 56px; height: 5px; border-radius: 3px;
+    background: var(--accent); margin-top: 10px;
+  }
+  h2 { font-size: 1.05rem; margin: 28px 0 8px; }
+  p, ul, ol { margin: 0 0 12px; font-size: .95rem; }
+  ul, ol { padding-inline-start: 1.4em; }
+  li { margin-bottom: 4px; }
+  footer { margin-top: 44px; font-size: .85rem; }
+  .date { color: var(--sub); font-size: .85rem; margin: 14px 0 30px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="サイト案内"><a href="../index.html">← アプリ一覧</a></nav>
+  <main>
+    <h1>Color Ratio Lab プライバシーポリシー</h1>
+    <p class="date">最終更新日 <time datetime="2026-12-17">2026年12月17日</time></p>
+
+    <p>本ポリシーは、アプリ「Color Ratio Lab」における情報の取り扱いについて説明します。</p>
+
+    <h2>1. アプリで収集する情報</h2>
+    <p>本アプリはアカウント登録を必要とせず、氏名、メールアドレス、位置情報、広告識別子、利用状況などの情報をアプリから収集しません。色の計算や保存は端末内で行い、開発者のサーバーや外部サービスへ利用データを送信しません。広告配信やアクセス解析のための第三者SDKも組み込んでいません。</p>
+
+    <h2>2. 端末内に保存するデータ</h2>
+    <ul>
+      <li>保存したミックスの元の2色、混合割合、混合方式、保存日、名称、メモ、お気に入りの状態</li>
+      <li>最近使った色とアプリ設定</li>
+      <li>「起動時に前回状態を復元」がオンの場合は、編集中の色や割合などの作業状態</li>
+    </ul>
+    <p>これらのデータは、保存したミックスの再利用や、次回起動時の表示のために使います。保存したミックスは「保存」タブで項目を開き、「削除」から個別に消せます。「起動時に前回状態を復元」をオフにすると、保存された作業状態が消去されます。アプリを削除すると、その端末上のアプリデータが削除されます。</p>
+    <p>本アプリにはiCloudなどを使った独自の同期機能はありません。端末の設定によっては、アプリデータがOSのバックアップに含まれる場合があります。</p>
+
+    <h2>3. クリップボード</h2>
+    <p>「コピー」をタップすると、その時点の混合色のHEXコードをシステムのクリップボードに書き込みます。アプリがクリップボードの内容を自動で読み取ることはありません。利用者は、コピーしたコードを別のアプリの入力欄に貼り付けたり、他のアプリからコピーしたコードを本アプリのHEX欄に貼り付けたりできます。コピーしたコードのデバイス間共有は、OSの連係設定に従います。</p>
+
+    <h2>4. メールでのお問い合わせ</h2>
+    <p>お問い合わせの際にお送りいただいたメールアドレスや内容は、回答と調査のために使用し、対応に必要な期間保持します。お問い合わせの内容に関する削除のご希望は、<a href="mailto:app04460@gmail.com">app04460@gmail.com</a>までご連絡ください。</p>
+
+    <h2>5. ポリシーの変更</h2>
+    <p>情報の取り扱いを変更する場合は、このページを更新します。</p>
+  </main>
+  <footer><a href="support.html">サポートページ</a></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サポート | Color Ratio Lab</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f7f9fb; --card: #ffffff; --text: #1a202c; --sub: #5a6572;
+    --accent: #6339a6; --line: #e3e8ee;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15181c; --card: #1f242a; --text: #e8ecf0; --sub: #a8b1bb;
+      --accent: #c9aafa; --line: #333a42;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text); line-height: 1.9;
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+  nav { font-size: .85rem; margin-bottom: 28px; }
+  nav a, footer a { color: var(--sub); }
+  a { color: var(--accent); text-underline-offset: .2em; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  h1 { font-size: 1.4rem; line-height: 1.5; margin: 0 0 6px; }
+  h1::after {
+    content: ""; display: block; width: 56px; height: 5px; border-radius: 3px;
+    background: var(--accent); margin-top: 10px;
+  }
+  h2 { font-size: 1.05rem; margin: 28px 0 8px; }
+  p, ul, ol { margin: 0 0 12px; font-size: .95rem; }
+  ul, ol { padding-inline-start: 1.4em; }
+  li { margin-bottom: 4px; }
+  footer { margin-top: 44px; font-size: .85rem; }
+  .faq {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 16px 20px; margin-bottom: 12px;
+  }
+  .faq h3 { font-size: .95rem; margin: 0 0 6px; }
+  .faq p { color: var(--sub); font-size: .9rem; margin: 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="サイト案内"><a href="../index.html">← アプリ一覧</a></nav>
+  <main>
+    <h1>Color Ratio Lab サポート</h1>
+    <p>Color Ratio Labは、2色を好きな割合で混ぜ、できた色をRGB値やHEXコードで確認できるアプリです。混合方式や割合を変えながら、使いたい色を探せます。</p>
+
+    <h2>基本の使い方</h2>
+    <ol>
+      <li><strong>2色を選ぶ。</strong>「ミックス」タブで「色A」と「色B」の色見本をタップします。RGBのスライダーや数値欄、HEX欄で色を指定し、「決定」をタップします。</li>
+      <li><strong>割合を調整する。</strong>スライダーを動かすと、混合色が1%刻みで変わります。現在の割合をタップして数値を入力するか、25:75、50:50、75:25のボタンでも指定できます。</li>
+      <li><strong>色を見比べる。</strong>「結果を比較する」をタップすると、同じ2色と割合で「RGB（標準）」と「Linear RGB」の結果を確認できます。「割合一覧」タブでは、10%、5%、1%刻みの色をリストやカラーバーで表示できます。色をタップすると、その割合が「ミックス」に反映されます。</li>
+      <li><strong>色をコピー・保存する。</strong>「ミックス」の「コピー」で混合色のHEXコードをコピーできます。「保存」で組み合わせを登録し、「保存」タブから名称やメモ、お気に入りを編集できます。「ミックスで開く」を選ぶと、保存した色、割合、混合方式で調整を再開できます。</li>
+    </ol>
+
+    <h2>よくあるご質問</h2>
+
+    <article class="faq">
+      <h3>HEXコードが入力できません。</h3>
+      <p>0〜9とA〜F（小文字も可）を使った6桁のコードを入力してください。先頭の「#」は省略できます。たとえば、#FF8800とFF8800は同じ色です。</p>
+    </article>
+
+    <article class="faq">
+      <h3>同じ割合で混ぜても、混合方式によって色が違うのはなぜですか？</h3>
+      <p>「RGB（標準）」はRGB値をそのまま混ぜます。「Linear RGB」は光の強さに対応する値に変換してから混ぜるため、仕上がりの明るさが変わることがあります。黒と白を50:50で混ぜると、RGB（標準）では#808080、Linear RGBでは#BCBCBCになります。</p>
+    </article>
+
+    <article class="faq">
+      <h3>インターネット接続やアカウントは必要ですか？</h3>
+      <p>色の計算や保存は端末内で行います。アカウント登録は不要で、オフラインでも利用できます。</p>
+    </article>
+
+    <article class="faq">
+      <h3>アプリを削除すると、保存した色はどうなりますか？</h3>
+      <p>アプリを削除すると、その端末上の保存済みミックス、最近使った色、設定が削除されます。アプリ独自のクラウド同期はありません。バックアップからの復元は端末の設定に従います。</p>
+    </article>
+
+    <h2>お問い合わせ</h2>
+    <p>不具合の報告や機能のご要望は、<a href="mailto:app04460@gmail.com">app04460@gmail.com</a>までお送りください。</p>
+    <p>不具合の場合は、端末の機種、OSのバージョン、アプリのバージョン、発生した操作をお知らせいただくと確認しやすくなります。アプリのバージョンは「ミックス」画面右上の「…」から「アプリについて」を開くと確認できます。</p>
+  </main>
+  <footer><a href="privacy.html">プライバシーポリシー</a></footer>
+</div>
+</body>
+</html>
