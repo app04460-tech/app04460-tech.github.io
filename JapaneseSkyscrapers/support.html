@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>サポート | 日本の超高層ビル</title>
+<style>
+  :root { --bg:#f7f9fb; --card:#ffffff; --text:#1a202c; --sub:#5a6572; --accent:#0a62cc; --line:#e3e8ee; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#15181c; --card:#1f242a; --text:#e8ecf0; --sub:#9aa4ae; --accent:#6ab0ff; --line:#333a42; }
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;
+         background:var(--bg); color:var(--text); line-height:1.9; }
+  .wrap { max-width:720px; margin:0 auto; padding:48px 20px 64px; }
+  nav { font-size:.85rem; margin-bottom:28px; }
+  nav a { color:var(--sub); text-decoration:none; }
+  nav a:hover { color:var(--accent); }
+  h1 { font-size:1.4rem; margin-bottom:6px; }
+  h1::after { content:""; display:block; width:56px; height:5px; border-radius:3px;
+              background:var(--accent); margin-top:10px; }
+  .lead { color:var(--sub); font-size:.9rem; margin:14px 0 30px; }
+  h2 { font-size:1.05rem; margin:28px 0 8px; }
+  p { margin-bottom:12px; font-size:.95rem; }
+  .faq { background:var(--card); border:1px solid var(--line); border-radius:12px;
+         padding:16px 20px; margin-bottom:12px; }
+  .faq h3 { font-size:.95rem; margin-bottom:6px; }
+  .faq p { color:var(--sub); font-size:.9rem; margin:0; }
+  a { color:var(--accent); }
+  footer { margin-top:44px; color:var(--sub); font-size:.8rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="../index.html">← アプリ一覧</a></nav>
+  <h1>日本の超高層ビル サポート</h1>
+  <p class="lead">日本にある150m以上の超高層ビルを、高さのシルエットで見比べ、選んだビルを上空から3Dで眺めるアプリです。</p>
+
+  <h2>使い方</h2>
+  <p><strong>ビルを選ぶ</strong><br>図を横に送り、塔をタップします。図の下の「300m〜」などを押すと、その高さの先頭へ移ります。</p>
+  <p><strong>高さの差を見る</strong><br>ビルを選んで「固定して比べる」を押し、別のビルを選ぶと、差がメートルで表示されます。</p>
+  <p><strong>建った順に見る</strong><br>並び順を「竣工年順」に切り替えます。</p>
+  <p><strong>3Dで見る</strong><br>ビルを選んで「3Dで見る」を押します。1km以内の近くのビルへも移動できます。左上の「‹」で戻ります。</p>
+  <p><strong>名前や地域から探す</strong><br>画面上の虫眼鏡を押して、一覧を開きます。</p>
+
+  <h2>よくある質問</h2>
+
+  <div class="faq">
+    <h3>Q. 3D表示が出ません</h3>
+    <p>A. 3D表示にはインターネット接続が必要です。通信環境をご確認のうえ、もう一度開いてください。高さ比べと一覧・検索は、通信がなくても使えます。</p>
+  </div>
+
+  <div class="faq">
+    <h3>Q. 3Dで見ると、ビルが建っていません</h3>
+    <p>A. 3D表示にはAppleのマップを使っています。新しいビルでは、マップの画像がまだ更新されておらず、工事中や建設前の姿で表示されることがあります。</p>
+  </div>
+
+  <div class="faq">
+    <h3>Q. 載っていないビルがあります</h3>
+    <p>A. 収録しているのは、建物本体の高さが150m以上の現存するビルです。アンテナを除くと150mに届かないビル、電波塔、建設中のビルは含みません。</p>
+  </div>
+
+  <div class="faq">
+    <h3>Q. 高さや階数が、ほかの資料と違います</h3>
+    <p>A. 資料によって数値が異なることがあります。誤りに気づかれた場合は、お問い合わせよりご連絡いただけると助かります。</p>
+  </div>
+
+  <div class="faq">
+    <h3>Q. 塔の形が実際のビルと違います</h3>
+    <p>A. シルエットは高さと階数をもとにした簡単な図で、実際の外観を表すものではありません。</p>
+  </div>
+
+  <h2>データの出典</h2>
+  <p>名称・高さ・階数・竣工年は、日本語版Wikipediaの超高層建築物の一覧(<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</a>)をもとに整理しました。一覧にない棟は、全国の超高層ビルリスト(skyskysky.net)と照合しています。</p>
+  <p>座標は、Wikidata(CC0)、© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>(ODbL)、国土地理院 地理院タイル(全国最新写真)などをもとにしています。</p>
+
+  <h2>お問い合わせ</h2>
+  <p>不具合のご報告・ご要望は、下記メールアドレスまでお願いいたします。</p>
+  <p><a href="mailto:app04460@gmail.com">app04460@gmail.com</a></p>
+
+  <footer><a href="privacy.html" style="color:var(--sub)">プライバシーポリシー</a></footer>
+</div>
+</body>
+</html>
